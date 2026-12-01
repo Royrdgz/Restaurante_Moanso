@@ -16,5 +16,15 @@ namespace RestauranteMoanso
         {
             InitializeComponent();
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnCliente_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

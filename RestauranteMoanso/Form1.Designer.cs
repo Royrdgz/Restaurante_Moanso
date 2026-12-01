@@ -28,13 +28,47 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.btnCliente = new System.Windows.Forms.Button();
+            this.lblModulo = new System.Windows.Forms.Label();
+            this.SuspendLayout();
+            // 
+            // btnCliente
+            // 
+            this.btnCliente.Location = new System.Drawing.Point(101, 121);
+            this.btnCliente.Name = "btnCliente";
+            this.btnCliente.Size = new System.Drawing.Size(134, 52);
+            this.btnCliente.TabIndex = 0;
+            this.btnCliente.Text = "Registrar Cliente";
+            this.btnCliente.UseVisualStyleBackColor = true;
+            this.btnCliente.Click += new System.EventHandler(this.btnCliente_Click);
+            // 
+            // lblModulo
+            // 
+            this.lblModulo.AutoSize = true;
+            this.lblModulo.Location = new System.Drawing.Point(314, 52);
+            this.lblModulo.Name = "lblModulo";
+            this.lblModulo.Size = new System.Drawing.Size(104, 13);
+            this.lblModulo.TabIndex = 1;
+            this.lblModulo.Text = "Gestión Restaurante";
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.lblModulo);
+            this.Controls.Add(this.btnCliente);
+            this.Name = "Form1";
             this.Text = "Form1";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
         }
 
         #endregion
+
+        private System.Windows.Forms.Button btnCliente;
+        private System.Windows.Forms.Label lblModulo;
     }
 }
 
