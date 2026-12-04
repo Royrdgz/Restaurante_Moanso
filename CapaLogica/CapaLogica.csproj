@@ -41,7 +41,24 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="logAreaCocina.cs" />
+    <Compile Include="logAsignacionMesa.cs" />
+    <Compile Include="logBebidaPreparada.cs" />
     <Compile Include="logCliente.cs" />
+    <Compile Include="logColaEspera.cs" />
+    <Compile Include="logDespachoAlmacen.cs" />
+    <Compile Include="logExistenciaCocina.cs" />
+    <Compile Include="logInsumo.cs" />
+    <Compile Include="logMesa.cs" />
+    <Compile Include="logOrganizarPedidos.cs" />
+    <Compile Include="logPago.cs" />
+    <Compile Include="logPedido.cs" />
+    <Compile Include="logPreparacion.cs" />
+    <Compile Include="logProduccion.cs" />
+    <Compile Include="logProductoCarta.cs" />
+    <Compile Include="logReceta.cs" />
+    <Compile Include="logRecetaPreparacion.cs" />
+    <Compile Include="logSolicitudInsumos.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

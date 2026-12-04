@@ -46,11 +46,65 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Form1.cs">
+    <Compile Include="CobrarCuenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CobrarCuenta.Designer.cs">
+      <DependentUpon>CobrarCuenta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DespachoAlmacen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DespachoAlmacen.Designer.cs">
+      <DependentUpon>DespachoAlmacen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EntregarPedido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EntregarPedido.Designer.cs">
+      <DependentUpon>EntregarPedido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmExistenciaCocina.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmExistenciaCocina.Designer.cs">
+      <DependentUpon>frmExistenciaCocina.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrincipal.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+      <DependentUpon>frmPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAsignarMesa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAsignarMesa.Designer.cs">
+      <DependentUpon>frmAsignarMesa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmColaEspera.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmColaEspera.Designer.cs">
+      <DependentUpon>frmColaEspera.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GestionPedido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GestionPedido.Designer.cs">
+      <DependentUpon>GestionPedido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mantenedorAreaCocina.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mantenedorAreaCocina.Designer.cs">
+      <DependentUpon>mantenedorAreaCocina.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mantenedorBebidaPreparada.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mantenedorBebidaPreparada.Designer.cs">
+      <DependentUpon>mantenedorBebidaPreparada.cs</DependentUpon>
     </Compile>
     <Compile Include="mantenedorCliente.cs">
       <SubType>Form</SubType>
@@ -58,13 +112,130 @@
     <Compile Include="mantenedorCliente.Designer.cs">
       <DependentUpon>mantenedorCliente.cs</DependentUpon>
     </Compile>
+    <Compile Include="mantenedorInsumo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mantenedorInsumo.Designer.cs">
+      <DependentUpon>mantenedorInsumo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mantenedorMesa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mantenedorMesa.Designer.cs">
+      <DependentUpon>mantenedorMesa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mantenedorPreparacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mantenedorPreparacion.Designer.cs">
+      <DependentUpon>mantenedorPreparacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MantenedorProductoCarta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MantenedorProductoCarta.Designer.cs">
+      <DependentUpon>MantenedorProductoCarta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mantenedorReceta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mantenedorReceta.Designer.cs">
+      <DependentUpon>mantenedorReceta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mantenedorRecetaPreparacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mantenedorRecetaPreparacion.Designer.cs">
+      <DependentUpon>mantenedorRecetaPreparacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OrganizarPedidos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OrganizarPedidos.Designer.cs">
+      <DependentUpon>OrganizarPedidos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PantallaCocina.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PantallaCocina.Designer.cs">
+      <DependentUpon>PantallaCocina.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Form1.resx">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="RegistrarPedido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegistrarPedido.Designer.cs">
+      <DependentUpon>RegistrarPedido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RegistrarProduccion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegistrarProduccion.Designer.cs">
+      <DependentUpon>RegistrarProduccion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SolicitudInsumos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SolicitudInsumos.Designer.cs">
+      <DependentUpon>SolicitudInsumos.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="CobrarCuenta.resx">
+      <DependentUpon>CobrarCuenta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DespachoAlmacen.resx">
+      <DependentUpon>DespachoAlmacen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EntregarPedido.resx">
+      <DependentUpon>EntregarPedido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAsignarMesa.resx">
+      <DependentUpon>frmAsignarMesa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmColaEspera.resx">
+      <DependentUpon>frmColaEspera.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmExistenciaCocina.resx">
+      <DependentUpon>frmExistenciaCocina.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrincipal.resx">
+      <DependentUpon>frmPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GestionPedido.resx">
+      <DependentUpon>GestionPedido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mantenedorAreaCocina.resx">
+      <DependentUpon>mantenedorAreaCocina.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mantenedorBebidaPreparada.resx">
+      <DependentUpon>mantenedorBebidaPreparada.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="mantenedorCliente.resx">
       <DependentUpon>mantenedorCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mantenedorInsumo.resx">
+      <DependentUpon>mantenedorInsumo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mantenedorMesa.resx">
+      <DependentUpon>mantenedorMesa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mantenedorPreparacion.resx">
+      <DependentUpon>mantenedorPreparacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MantenedorProductoCarta.resx">
+      <DependentUpon>MantenedorProductoCarta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mantenedorReceta.resx">
+      <DependentUpon>mantenedorReceta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mantenedorRecetaPreparacion.resx">
+      <DependentUpon>mantenedorRecetaPreparacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OrganizarPedidos.resx">
+      <DependentUpon>OrganizarPedidos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PantallaCocina.resx">
+      <DependentUpon>PantallaCocina.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -75,6 +246,15 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="RegistrarPedido.resx">
+      <DependentUpon>RegistrarPedido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RegistrarProduccion.resx">
+      <DependentUpon>RegistrarProduccion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SolicitudInsumos.resx">
+      <DependentUpon>SolicitudInsumos.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>

@@ -33,6 +33,8 @@
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -41,7 +43,37 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="entAreaCocina.cs" />
+    <Compile Include="entAsignacionMesa.cs" />
+    <Compile Include="entAsignacionPreparacion.cs" />
+    <Compile Include="entAsistenciaAlmacen.cs" />
+    <Compile Include="entBebidaPreparada.cs" />
     <Compile Include="entCliente.cs" />
+    <Compile Include="entConsumoPreparacion.cs" />
+    <Compile Include="entDespachoAlmacen.cs" />
+    <Compile Include="entDetalleDespachoAlmacen.cs" />
+    <Compile Include="entDetallePedido.cs" />
+    <Compile Include="entDetallePreparacion.cs" />
+    <Compile Include="entDetalleReceta.cs" />
+    <Compile Include="entDetalleSolicitudInsumos.cs" />
+    <Compile Include="entExistenciaCocina.cs" />
+    <Compile Include="entExistenciaPreparacion.cs" />
+    <Compile Include="entIncidenciaPedido.cs" />
+    <Compile Include="entInsumo.cs" />
+    <Compile Include="entMesa.cs" />
+    <Compile Include="entPago.cs" />
+    <Compile Include="entPedido.cs" />
+    <Compile Include="entPrecioPresentacionBebida.cs" />
+    <Compile Include="entPreparacion.cs" />
+    <Compile Include="entPreparacionReceta.cs" />
+    <Compile Include="entPresentacionBebida.cs" />
+    <Compile Include="entProduccion.cs" />
+    <Compile Include="entProductoCarta.cs" />
+    <Compile Include="entReceta.cs" />
+    <Compile Include="entRecetaPreparacion.cs" />
+    <Compile Include="entReservaDetallePedido.cs" />
+    <Compile Include="entSolicitudInsumos.cs" />
+    <Compile Include="entTicketEspera.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

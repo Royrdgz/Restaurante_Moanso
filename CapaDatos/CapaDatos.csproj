@@ -32,6 +32,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
+    <Reference Include="System.Configuration" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
@@ -41,7 +42,29 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Class1.cs" />
+    <Compile Include="ConexionRestaurante.cs" />
+    <Compile Include="SqlColaMesas.cs" />
+    <Compile Include="AreaCocina.cs" />
+    <Compile Include="darPreparacionReceta.cs" />
+    <Compile Include="datAsignacionMesa.cs" />
+    <Compile Include="datAsignacionPreparacion.cs" />
+    <Compile Include="datBebidaPreparada.cs" />
+    <Compile Include="datCliente.cs" />
+    <Compile Include="datDespachoAlmacen.cs" />
+    <Compile Include="datExistenciaCocina.cs" />
+    <Compile Include="datExistenciaPreparacion.cs" />
+    <Compile Include="datInsumo.cs" />
+    <Compile Include="datMesa.cs" />
+    <Compile Include="datPago.cs" />
+    <Compile Include="datPedido.cs" />
+    <Compile Include="datPreparacion.cs" />
+    <Compile Include="datProduccion.cs" />
+    <Compile Include="datProductoCarta.cs" />
+    <Compile Include="datReceta.cs" />
+    <Compile Include="datRecetaPreparacion.cs" />
+    <Compile Include="datReservaDetallePedido.cs" />
+    <Compile Include="datSolicitudInsumos.cs" />
+    <Compile Include="datTicketEspera.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
